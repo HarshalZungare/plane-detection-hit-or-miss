@@ -1,7 +1,10 @@
 # Plane Detection in a Satellite Image using the Hit-or-Miss Transform (V7)
 
 **Course:** GNR607 – Principles of Satellite Image Processing  
-**Student:** P Sandeep (26M0333), IIT Bombay
+**Student:** Harshal Zungare (26M0306),
+             Saket Singh (26M0309),
+             Priyesh Ranjan Singh (26M0311),
+             Mohit Govli (26M0334)
 
 ## 1. Task
 1. Download a satellite image that contains airplanes.
